@@ -40,7 +40,7 @@ The interface is designed primarily for **Persian/Farsi users** and uses a right
 ## Screenshots
 ### Initial Game State
 
-![Initial Game](docs\screenshots\game.png)
+![Initial Game](docs/screenshots/game.png)
 
 ### Answer Feedback
 
