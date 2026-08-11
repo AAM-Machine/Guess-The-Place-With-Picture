@@ -40,11 +40,11 @@ The interface is designed primarily for **Persian/Farsi users** and uses a right
 ## Screenshots
 ### Initial Game State
 
-![Initial Game](pictures\game.png)
+![Initial Game](docs\screenshots\game.png)
 
 ### Answer Feedback
 
-![Answer Feedback](pictures\answer.png)
+![Answer Feedback](docs\screenshots\answer.png)
 
 ## Tech Stack
 
