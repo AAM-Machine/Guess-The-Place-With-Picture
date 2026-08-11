@@ -44,7 +44,7 @@ The interface is designed primarily for **Persian/Farsi users** and uses a right
 
 ### Answer Feedback
 
-![Answer Feedback](docs\screenshots\answer.png)
+![Answer Feedback](docs/screenshots/answer.png)
 
 ## Tech Stack
 
